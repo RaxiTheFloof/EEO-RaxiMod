@@ -12,7 +12,11 @@ This (vibe coded) mod is a modification of KyYay's Everybody Edits Offline (EEOO
 - Python API (localhost) support where you can use Python to communicate with EEO:RM to do stuff in real time
 - And so on!
 
-**See images below so u can see it for yourself what this mod adds, kinda lazy to make a detailed description of this project**
+### Go to the Releases on your right to get the latest .swf file!
+<img width="204" height="108" alt="image" src="https://github.com/user-attachments/assets/e4fe2905-3cc2-4d31-996d-e490ee3172e1" />
+
+
+## *See images below so u can see it for yourself what this mod adds, kinda lazy to make a detailed description of this project*
 
 # Images
 <img width="1276" height="998" alt="image" src="https://github.com/user-attachments/assets/d91b0397-52df-4d86-a1d4-9c688606a53b" />
