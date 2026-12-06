@@ -40,7 +40,8 @@ This (vibe coded) mod is a modification of KyYay's Everybody Edits Offline (EEOO
 <img width="1065" height="768" alt="image" src="https://github.com/user-attachments/assets/bc0a2179-0d70-4581-88f6-7dcba41bd6a0" />
 
 ## NaN GD inspired bands feature...!
-### cuz why not
+### cuz why not (they're manual though, for now)
+might add a feature which counts the frame window of a macro in the future
 <img width="1335" height="1000" alt="image" src="https://github.com/user-attachments/assets/6b9fb21b-1f94-4e12-bbd8-af859d858abb" /> <img width="1142" height="801" alt="image" src="https://github.com/user-attachments/assets/a863fe91-6f52-4fca-89f3-19cd23c0b56a" /> 
 
 
